@@ -10,3 +10,7 @@
 - [MapBox API](https://docs.mapbox.com/mapbox-gl-js/api/)
 - [React-map-gl](https://uber.github.io/react-map-gl/#/Documentation/introduction/introduction)
 - [Getting started with react and mapbox-gl-js](https://medium.com/swlh/getting-started-with-react-and-mapbox-gl-js-daa96477dd2c)
+
+## Hooks
+- [Making Sense of React Hooks](https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889)
+- [useAuth](https://usehooks.com/useAuth/)
