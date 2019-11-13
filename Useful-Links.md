@@ -14,3 +14,4 @@
 ## Hooks
 - [Making Sense of React Hooks](https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889)
 - [useAuth](https://usehooks.com/useAuth/)
+- [useModal](https://upmostly.com/tutorials/modal-components-react-custom-hooks)
