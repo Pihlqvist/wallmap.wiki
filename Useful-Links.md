@@ -15,3 +15,4 @@
 - [Making Sense of React Hooks](https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889)
 - [useAuth](https://usehooks.com/useAuth/)
 - [useModal](https://upmostly.com/tutorials/modal-components-react-custom-hooks)
+- [Do React Hooks Replace Higher Order Components (HOCs)?](https://medium.com/javascript-scene/do-react-hooks-replace-higher-order-components-hocs-7ae4a08b7b58)
