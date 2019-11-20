@@ -17,3 +17,6 @@
 - [useAuth](https://usehooks.com/useAuth/)
 - [useModal](https://upmostly.com/tutorials/modal-components-react-custom-hooks)
 - [Do React Hooks Replace Higher Order Components (HOCs)?](https://medium.com/javascript-scene/do-react-hooks-replace-higher-order-components-hocs-7ae4a08b7b58)
+
+## Looks
+- [Material UI Design](https://material-ui.com/getting-started/installation/)
